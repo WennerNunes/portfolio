@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // 2. Typing effect on main title (types once, cursor blinks with CSS)
     const mainTitle = document.querySelector('.main h1');
-    const fullText = 'Wenner Nunes\nFront-End Developer';
+    const fullText = 'Wenner Nunes\nFull Stack Developer';
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let charIndex = 0;
 
@@ -71,10 +71,18 @@ document.addEventListener('DOMContentLoaded', function() {
     // Project data (add a demo URL when the project is published)
     const projectsData = [
         {
+            title: "Garden Advisor",
+            description: "Command-line tool built for a Junior DevOps technical challenge: enter a UK postcode and get watering and frost advice from the weather forecast. It integrates two public APIs (postcodes.io and Open-Meteo) with Node.js v22 and native fetch, with zero external dependencies. 9 automated tests run in a GitHub Actions pipeline on every push and pull request, and the main branch is protected: a deliberately broken pull request was blocked by CI. Documented with a README, a daily research log and an AI-use statement.",
+            image: "Asset/garden-advisor.jpg",
+            tech: ["Node.js", "REST APIs", "Node Test Runner", "GitHub Actions", "CI/CD", "Branch Protection"],
+            demo: "",
+            code: "https://github.com/WennerNunes/garden-advisor"
+        },
+        {
             title: "CoffeeFlow",
-            description: "Income and expense tracker I built for our coffee farm. Filter by month, create your own categories, see income vs expenses over the last 6 months in a chart, switch to dark mode, and export or import a backup file. Data is saved in the browser with LocalStorage.",
+            description: "Stock, sales and cash tracker built for our real coffee business and used daily by non-technical staff. It cut the time we spent tracking stock by hand by 70%. Filter by month, create your own categories, see income vs expenses in a chart, switch to dark mode, and export or import a backup. Now in progress: moving storage from LocalStorage to a Node.js + PostgreSQL back end.",
             image: "Asset/coffeeflow.jpg",
-            tech: ["HTML5", "CSS3", "JavaScript", "Chart.js", "LocalStorage"],
+            tech: ["HTML5", "CSS3", "JavaScript", "Chart.js", "LocalStorage", "Node.js + PostgreSQL (in progress)"],
             demo: "https://coffeeflowapp.netlify.app/",
             code: "https://github.com/WennerNunes/Coffee-Flow"
         },
@@ -83,7 +91,7 @@ document.addEventListener('DOMContentLoaded', function() {
             description: "Personal finance tool to plan a monthly budget. Set a percentage target for each category, add and delete expenses, follow progress bars and a chart of budget vs spending, and switch between light and dark themes. Everything is saved with LocalStorage.",
             image: "Asset/household-budget.jpg",
             tech: ["HTML5", "CSS3", "JavaScript", "Chart.js", "LocalStorage"],
-            demo: "",
+            demo: "https://household-budget-wenner.netlify.app/",
             code: "https://github.com/WennerNunes/Household-Budget-Organizer"
         },
         {

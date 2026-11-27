@@ -1,508 +1,173 @@
-%PDF-1.7
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/Producer (pypdf)
-/Title (Wenner Nunes \055 CV)
-/Author (Wenner Luiz Santana Nunes)
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
-/Count 1
-/Kids [ 4 0 R ]
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
-/Outlines 10 0 R
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Contents 5 0 R
-/MediaBox [ 0 0 595.27557 841.88977 ]
-/Resources <<
-/Font 6 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
-/XObject <<
->>
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Parent 2 0 R
-/Annots [ 11 0 R 12 0 R ]
+/A <<
+/S /URI /Type /Action /URI (mailto:wennerluiz6@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 139.1606 730.4701 242.7676 741.8701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/Length 8865
+/A <<
+/S /URI /Type /Action /URI (https://wennernunes.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 250.6906 730.4701 285.5366 741.8701 ] /Subtype /Link /Type /Annot
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 51.35433 775.0394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Wenner Luiz Santana Nunes) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 763.0394 cm
-q
-BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf .266667 .266667 .266667 rg (Rickmansworth, UK  ) Tj (|) Tj (  wennerluiz6@gmail.com  ) Tj (|) Tj (  +44 7450 036390  ) Tj (|) Tj (  ) Tj /F2 9 Tf (Full right to work in the UK) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 751.0394 cm
-q
-BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf .266667 .266667 .266667 rg (Portfolio: ) Tj /F1 9 Tf .266667 .266667 .266667 rg (wennernunes.netlify.app) Tj (  ) Tj (|) Tj (  GitHub: github.com/WennerNunes) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 739.0394 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (LinkedIn: linkedin.com/in/wenner-luiz-santana-nunes-122712205) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 735.0394 cm
-Q
-q
-1 0 0 1 51.35433 712.0394 cm
-q
-.121569 .435294 .698039 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROFESSIONAL SUMMARY) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 708.5394 cm
-q
-.5 w
-1 J
-.733333 .733333 .733333 RG
-n 0 0 m 492.5669 0 l S
-Q
-Q
-q
-1 0 0 1 51.35433 656.7394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 39.8 Tm /F1 9 Tf 12.2 TL (Front-end developer with real-world projects built in HTML, CSS and JavaScript, currently deepening React, TypeScript and) Tj T* (Node.js through a Full Stack programme. Former business owner with 8 years running my own gardening company,) Tj T* (bringing strong client communication, reliability and self-management. Currently working as a freelance front-end developer) Tj T* (and digital consultant.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 633.7394 cm
-q
-.121569 .435294 .698039 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 630.2394 cm
-q
-.5 w
-1 J
-.733333 .733333 .733333 RG
-n 0 0 m 492.5669 0 l S
-Q
-Q
-q
-1 0 0 1 51.35433 615.0394 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12.2 TL /F2 9 Tf 0 0 0 rg (Proficient:) Tj /F1 9 Tf ( HTML5, CSS3, JavaScript \(ES6+\), Git & GitHub, Responsive Design) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 602.8394 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12.2 TL /F2 9 Tf 0 0 0 rg (Familiar / Learning:) Tj /F1 9 Tf ( React, TypeScript, Node.js, SQL, Firebase \(Auth & Firestore\), Flutter) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 590.6394 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12.2 TL /F2 9 Tf 0 0 0 rg (Tools & Other:) Tj /F1 9 Tf ( VS Code, Figma, npm, Chart.js, LocalStorage, REST API Integration, SEO Basics) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 567.6394 cm
-q
-.121569 .435294 .698039 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 564.1394 cm
-q
-.5 w
-1 J
-.733333 .733333 .733333 RG
-n 0 0 m 492.5669 0 l S
-Q
-Q
-q
-1 0 0 1 51.35433 548.1394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (CoffeeFlow \227 coffeeflowapp.netlify.app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 523.7394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 523.7394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Built a cash control app for our family coffee business, used in real life to track income and expenses, with interactive) Tj T* (charts \(Chart.js\), categories, dark mode and data backup \(HTML, CSS, JavaScript\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 507.7394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Space Login \(Client Project\) \227 github.com/WennerNunes/Space-login-Project) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 483.3394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 483.3394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Delivered a login and registration system for a paying client, with form validation, password visibility toggle and a) Tj T* (responsive UI. Code published with client approval.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 467.3394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Household Budget Organizer \227 github.com/WennerNunes/Household-Budget-Organizer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 442.9394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 442.9394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Developed a personal finance web app to plan monthly budgets and track expenses, with interactive spending charts) Tj T* (\(Chart.js\) and persistent data via LocalStorage.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 426.9394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Compound Interest Calculator \227 github.com/WennerNunes/compound-interest-calculator) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 402.5394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 402.5394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Built an interactive calculator for UK users, using JavaScript for real-time calculations and a mobile-first responsive) Tj T* (layout.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 386.5394 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Personal Portfolio \227 ) Tj (wennernunes.netlify.app) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 362.1394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 362.1394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Designed and built a themed, responsive portfolio with project modals, keyboard accessibility and scroll animations) Tj T* (\(HTML, CSS, JavaScript\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 339.1394 cm
-q
-.121569 .435294 .698039 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 335.6394 cm
-q
-.5 w
-1 J
-.733333 .733333 .733333 RG
-n 0 0 m 492.5669 0 l S
-Q
-Q
-q
-1 0 0 1 51.35433 319.6394 cm
-q
-BT 1 0 0 1 0 2.8 Tm 12 TL /F2 9.2 Tf 0 0 0 rg (Freelance Front-End Developer & Digital Consultant) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 308.6394 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 2.5 Tm /F3 8.5 Tf 11 TL (2025 \226 Present) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 296.4394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 4.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 296.4394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3.2 Tm /F1 9 Tf 12.2 TL (Built and delivered a login and registration system for a paying client \(HTML, CSS, JavaScript\).) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 272.0394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 272.0394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Supported All About Nata, a local Portuguese caf\351 in South Oxhey, with SEO improvements, market research and digital) Tj T* (marketing, helping strengthen its online presence.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 256.0394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Self-Employed Gardener \(Business Owner\) \227 Rickmansworth, UK) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 245.0394 cm
-q
-.266667 .266667 .266667 rg
-BT 1 0 0 1 0 2.5 Tm /F3 8.5 Tf 11 TL (2017 \226 2025) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 220.6394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 220.6394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Independently managed a client base end-to-end, from scheduling to service delivery, building long-term relationships) Tj T* (through clear communication and reliable work.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 196.2394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 16.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 196.2394 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 15.4 Tm /F1 9 Tf 12.2 TL (Planned and prioritised a full workload independently, developing organisational and time-management skills directly) Tj T* (transferable to project and client-facing work in tech.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 173.2394 cm
-q
-BT 1 0 0 1 0 3 Tm 14 TL /F2 11 Tf .121569 .435294 .698039 rg (EDUCATION & TRAINING) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 169.7394 cm
-q
-.5 w
-1 J
-.733333 .733333 .733333 RG
-n 0 0 m 492.5669 0 l S
-Q
-Q
-q
-1 0 0 1 51.35433 154.5394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 4.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 154.5394 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12.2 TL /F2 9 Tf 0 0 0 rg (Full Stack Development) Tj /F1 9 Tf ( \227 Sujeito Programador, Ongoing \(online\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 142.3394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 4.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 142.3394 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12.2 TL /F2 9 Tf 0 0 0 rg (JavaScript Fundamentals) Tj /F1 9 Tf ( \227 Udemy) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 130.1394 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 4.2 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 63.35433 130.1394 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12.2 TL /F2 9 Tf 0 0 0 rg (Bachelor's Degree in History) Tj /F1 9 Tf ( \227 Federal University of Esp\355rito Santo \(UFES\), Brazil) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 107.1394 cm
-q
-.121569 .435294 .698039 rg
-BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (LANGUAGES) Tj T* ET
-Q
-Q
-q
-1 0 0 1 51.35433 103.6394 cm
-q
-.5 w
-1 J
-.733333 .733333 .733333 RG
-n 0 0 m 492.5669 0 l S
-Q
-Q
-q
-1 0 0 1 51.35433 88.43937 cm
-q
-BT 1 0 0 1 0 3.2 Tm 12.2 TL /F1 9 Tf 0 0 0 rg (Portuguese: Native  ) Tj (|) Tj (  English: Fluent) Tj T* ET
-Q
-Q
- 
-
-endstream
 endobj
 6 0 obj
 <<
-/F1 7 0 R
-/F2 8 0 R
-/F3 9 0 R
+/A <<
+/S /URI /Type /Action /URI (https://github.com/WennerNunes)
+>> /Border [ 0 0 0 ] /Rect [ 293.4596 730.4701 323.0236 741.8701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/wenner-luiz-santana-nunes-122712205/)
+>> /Border [ 0 0 0 ] /Rect [ 330.9466 730.4701 366.8566 741.8701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://github.com/WennerNunes/garden-advisor)
+>> /Border [ 0 0 0 ] /Rect [ 295.9936 492.1701 319.8936 504.1701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://coffeeflowapp.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 282.1036 354.1701 328.2336 366.1701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/WennerNunes/Coffee-Flow)
+>> /Border [ 0 0 0 ] /Rect [ 336.5736 354.1701 360.4736 366.1701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 89.37 751.2 186.92 762.2 ]
-/Border [ 0 0 0 ]
 /A <<
-/S /URI
-/URI (https\072\057\057wennernunes\056netlify\056app)
->>
-/P 4 0 R
+/S /URI /Type /Action /URI (https://household-budget-wenner.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 325.9736 308.5701 372.1036 320.5701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 144.91 386.4 252.78 397.6 ]
-/Border [ 0 0 0 ]
 /A <<
-/S /URI
-/URI (https\072\057\057wennernunes\056netlify\056app)
->>
-/P 4 0 R
+/S /URI /Type /Action /URI (https://github.com/WennerNunes/Household-Budget-Organizer)
+>> /Border [ 0 0 0 ] /Rect [ 380.4436 308.5701 404.3436 320.5701 ] /Subtype /Link /Type /Annot
 >>
 endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://wennernunes.netlify.app)
+>> /Border [ 0 0 0 ] /Rect [ 109.2536 243.7701 217.6436 255.7701 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 19 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 18 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+15 0 obj
+<<
+/Contents 20 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 18 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+16 0 obj
+<<
+/PageMode /UseNone /Pages 18 0 R /Type /Catalog
+>>
+endobj
+17 0 obj
+<<
+/Author (Wenner Luiz Santana Nunes) /CreationDate (D:20261125111108+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261125111108+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Wenner Nunes \205 Full Stack) /Trapped /False
+>>
+endobj
+18 0 obj
+<<
+/Count 2 /Kids [ 14 0 R 15 0 R ] /Type /Pages
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3224
+>>
+stream
+Gb!#^bBDW"'&EF8C=T(Qdql`EAN&RM&pHEo@k#kGD'6,TU(%/4!*XBfI/Ft7PYAh@V01("Hn:CJJJV=qDH4d`%m9@Khm<GET#5L8I..6*kMSjJ"S3!\Rid#>n@LdBZ0MR%'#6Jp]&D<5+fu6g*I.:`/.R^'i,9Bj?s^ZfmfEbWZX@1-)uYV`UP+P[rdYmFRW&>#)NO(lbl<:j5E3K4#@F&Z)FlrcXrmFY1'KW/ilNGG2]>2ks(E4B)mB"pqr[nur7LGupP)TiiEa><bVVnpi=p3lM&I]<(Trjq)AYUoLA>\GZW,Aaqts#rkl.F4&!oWI6K7@T`IJb\I!>,gC14_Y+/[k+"1R+S'htk^_UV7L>rqHUV9Xe=<(SCQ@[)bMC,B'K">/Oun4`>jRs'j"rr@n5B#lhXb#<u/o>g5Uqta\"J5"B1apVT67@rLhQO0OmT>oFY!tLO1otrNZm_fWFW5,%DmPp*T?SIifE:Bd!Rj>\ZJmdTXIX(mq+ACQ=9R:n/ab)[pTfW_#]/r>tl;#3ClT>B!NH,R)p$oi]f-l5j'RSbl8N?BHgak_:qB1_tf$@JdIjG%H.RKPmMTS,)\+$Ve/ql<"7`A+u^SgoqZeXfm$d,Y-46H]n_+V4tbi"?!CcUKQMO^sQ5+%#`=(s'Xee."J*qDZWkf80j!^PH6cSk=.U:LI/8kZu.aJIhk&:"IQU(A`.&+bhu%\1aT%fB(>8BVK<T.(&l=q5Q'Y;,$G"j;Y+bf&2_(dsspf%-9gb[Yj]ikd^SP1G_PWb/1AC+9/!<3*L$98Nq5hB8n=$)F`YV)II6_):>6BG=uZ1N?Weps5e8TQLSH#h4N>mA;!B&dY:l,1hk2#ha#e$c+l#)D*G50a!D-[i6Y5S*e(3P\M\XJs18SBoS'lFQ"'X+V?Q.V$#m'$&@d]`/6oJA;8m6dO<78.D$In7B,5]M,Xs5!Tu]tBTt5'2AT:BC@gLYaQn#)m2IIo/8_P#BL%`iG,n4h967KT988^`S1*b7n2,WMh"/16cS7"39aQI*2.^Shnr'CZfC(WE-0g=iE9\cURXW9TNOMtC>57.J4Y(_7P,E,DH^I:i1@*l'YN4N;a`m&!H#)g&7GPt=95NW7lj!qM7VB'gf>X5.j>^GtR$:SYY)J!GW+[o9LZ1nd:A52qcc5Z$*L$-lBoFsM@WXM\8n8AujT$[^!0EsN97t^Dfk_-gQflNUd0)!iPT,rA,V$3H1B=@uil4%[j\OZF3)Vma&!6@GG+Ftm3lRT7[=Va:d84.3L?oN,3"P5p7/CA'OL6/r2C9jl*1)iXZo".a[#[<<#rSLRmE>Df!88jX0ZDmrY\.Hm+.N_Te<=Q,S':Ao)4ZKk*N2\YPk_@8p_f7>R90n`+Un'?=$7MWUMtcPngE89&/6Zb).IHhP4=m^>?qRGMpW.Fg,dU]&A2^qK7AY-ZFU!X_pR!"ER[Y84:!>&e>VeLX/5uCdX?EmP[DK']hRR,Phf.^j<J%K6'0m*SfU;(rU/bE\!,9L$IuZM!&TjXs('_?nsgD"Zec@)oXLSg)u1e[MX]uZ8>]F1[BckIWuWSQNI48i_AMhFhZ@hXk16_c5V83q%I4nR;kSj[d3pFs2WSI&jAIB8,eKa![^o;%7SFG#U,7$J,te1FW.mq"?j;mu/^7!0^MBL^i!mYjOjD".K*]LZOhu8Hd5/)G6(E"UKkrQd8jM2`),4tfKuI_bX)b2DfRBuc++?V;@dsY]FtGWOI1lbWQ@9$^>(ueTjdgq@mi!K"bTn(e)=j"%Bnf$ikDo:sA^AHk=<;dkQUDM9pfYGs:QoO%qP\qKLue1iArmU!>*Y*dRMs77ITRC"TM&b#\ME#DJ`)&Zin'1D'L86ICR4;LYh,!H-dbZqHn/b)7X":Lb>u(h&5.\6:qfseMbsjteL1ka;+<n['?hn/F;AdG_R6`_:%c*I2-&';NT7?L=A!Rmgu>d4e$TCad%?iGP)8fLZN5<2rOkjT^5ZbeC[HFDTQr$8`e_5::0U=g%Krr[N_Vg1R6!>QPhhdk"GofF@%q<b?OfThLQ+VfJJs:m`%V[UB'1:[]u_T_O*rtVn$996G"pdP?=+5Vd#I&@ZhK<tF2W9<IJ5.2pC"GHqOg3F9=D"(G3`lP9Di3Xfngr_o":QRm6,Bb7=*cf*au!499NVVZlL%?V1+7JceGeZoLGFS,f[90ds@p3_rWIh_%5u;K$kpj#='$B4)(LmT^(4_*ib:NUh,`uPnoMsSRc.Q-#D.\UIDA!okWG4fBp$69BFM>&+"?Bai&kh3Z@t/fPRB@$pll[2V4_/)[<oElNbfc/-X5T\B0]Lq^`,lkmr/2G<_$me!'#!pMBR''=5M3gj?KngXt?p>I]Y;P.Fu/*0Ec_M8hkQMJZEo$Vd"/\lc,ROto/DWDm_U\Et_QB#MlFf#%mZN.7`#1oj3*E$5S2TCrlO%;u'@lV@&%4XI]hdB-.pH!Q4iIq&!^/'L]8VS'$7EWa776HsMWVpptj/Hl)MY`oh,Y\+LN4_B%t,N?MH_^S4ZIc@o[:Jek*aj?g3*&aPNB)(Z^ecT2Uf)o><R-_N*e[Mg^M-luV_A$"-lMCZ&He:J6ljkseqTPaG!$knKGKpH=^=OdtYX,?T)?3[f*g%$j'E/Z3]a=HeE(UM<$%io-<PpZXV!WRh9?&YQQ60SdZ'kP?n:J/['I0$$LgkiRm(IQ!\$8;c@-M,f(7?2TXlj\)L8g%a[aAccI;aP4ja9]IL1'AhcM6K$:u^`rWO6YS(JsI;%5[2oQd&pCA_9B!ctX`ii,\5p)[G:4-$r^kI2gr$E*dZ%p$D%OF&s_-B+`q-/1MjI>M3E@rJ30f>)Gee-_cFub`I*K1oLs`OtX])2nV!]N@s2]pC[_0"90ETDT`0T<ue%=ml//:j3Edr#^cHLOs%"40OVYE[!/Y(\$>n:?JQ'iT,UM>Kl;st-J2=%@b*6U$O8)p&N$m>O`)M16q1u;CB-2_[spI2]Utk791HE':QG_KS[r+u!nBd!C0G&DMN,KI&i<HQ-u^q"m,Un7#t3[j0(j`lN_Js%:nt*5*Hk"Ka1de4.8'1`2*]N0+=.ZlL0=EYr;Ii(Dt,7kd40pcQ?Y^lSRkN1G6bmu>S>2+Z[ip=c?>ekhm;P$fO_"*K+%f@6)eQn9grYroMSSYdb8eF6k1TR99_-J[#n>F5-:BZ5(/%W;D`O>D"t\]gTB9BE=?lcQssW-$G7L,!$3-X&"_<Onc~>endstream
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 611
+>>
+stream
+Gau1)6#W5H(l%MT(%6!MRN1&b89SdU6p'JV.Wd$j(-'7'Z)KIGZ<oha1f_+T;`^lo_!ld0K-.i:'GPAnQ4:(>0j-4bNdM3m,u`l?/G%9\LqQb7)50/f3O0MK/>EVb1O<c)Ks!F-?^g3*ip-$$]n-m6OZ/('Q=XRe:WPbUieK<ZHB%ImG"d9'_hS%,P8+=tJUaC<>4l'/j$ibWhrJ*YgG[LTJN7Oe.$%2DSmp/58`_PlSZSGr6tIAGSn9Bfdq\,Yp#]U'Xr9l@P5U.J2@H*p<H8<>9*n7PF8k93E<g(E?$5#8_fZ\E=\0tt*f\lHf-u3"h.#'F7@YVU8D4@0/W/b3[G2JV03C4(>Nqn9:2,$E_^V,uheeVj)RU6DK\/pFC3eNF1ad[fkRDQBHF@b/3(q[[85,6#N.Xg1Bu2LHEfpPKK*W6a6`>X+kcUqM=4RY*".DqUo$L#nA%Y%j5HO:4QdR<]J%[hlY&@P1]W=rtPcgN5T/pZIV%_qk_GjX+>,uNG/VQ"'e0-']!B]%,Dh"1Z4IpK1.8Pik%FupPnOHeFA%^^Q>*ul;[HoN2h-9(>\sJsU&K0QX?A>,F4;C`ZlrJ;cOIut#)#XJoa[[3~>endstream
+endobj
 xref
-0 13
+0 21
 0000000000 65535 f 
-0000000015 00000 n 
-0000000120 00000 n 
-0000000179 00000 n 
-0000000245 00000 n 
-0000000487 00000 n 
-0000009404 00000 n 
-0000009455 00000 n 
-0000009562 00000 n 
-0000009674 00000 n 
-0000009789 00000 n 
-0000009811 00000 n 
-0000009994 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000501 00000 n 
+0000000684 00000 n 
+0000000866 00000 n 
+0000001082 00000 n 
+0000001279 00000 n 
+0000001464 00000 n 
+0000001659 00000 n 
+0000001855 00000 n 
+0000002065 00000 n 
+0000002249 00000 n 
+0000002531 00000 n 
+0000002737 00000 n 
+0000002807 00000 n 
+0000003115 00000 n 
+0000003183 00000 n 
+0000006499 00000 n 
 trailer
 <<
-/Size 13
-/Root 3 0 R
-/Info 1 0 R
+/ID 
+[<47e615d5bd23e324871986c464edc008><47e615d5bd23e324871986c464edc008>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 17 0 R
+/Root 16 0 R
+/Size 21
 >>
 startxref
-10178
+7201
 %%EOF

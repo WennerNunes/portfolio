@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wenner Nunes | Front-End Developer</title>
-    <meta name="description" content="Portfolio of Wenner Nunes, front-end developer in the UK. Projects built with HTML, CSS and JavaScript, including CoffeeFlow, a cash control app.">
+    <title>Wenner Nunes | Junior Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Wenner Nunes, junior full stack developer in the UK. React, TypeScript, Node.js and PostgreSQL, with CI/CD on GitHub Actions. Projects include Garden Advisor and CoffeeFlow.">
 
     <!-- Preview card when the link is shared (LinkedIn, WhatsApp...) -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Wenner Nunes | Front-End Developer">
-    <meta property="og:description" content="Front-end developer building real tools with HTML, CSS and JavaScript. See my projects.">
+    <meta property="og:title" content="Wenner Nunes | Junior Full Stack Developer">
+    <meta property="og:description" content="Junior full stack developer building real tools with React, TypeScript, Node.js and PostgreSQL. See my projects.">
     <meta property="og:image" content="https://wennernunes.netlify.app/Asset/Jedi_Wenner.jpg">
     
     <!-- Hides sections for the reveal animation only when JavaScript is running -->
@@ -36,7 +36,7 @@
         <!-- Hero Section -->
         <section id="home" class="main">
             <div>
-                <h1>Wenner Nunes<br>Front-End Developer</h1>
+                <h1>Wenner Nunes<br>Full Stack Developer</h1>
                 <p>Developing solutions with the Force of code!</p>
                 <a href="#projects" class="call-to-action">Explore my projects 👇</a>
             </div>
@@ -47,27 +47,45 @@
             <div>
                 <h2>About the Developer</h2>
                 <p>
-                    I'm Wenner, a front-end developer based in the UK. I have a degree in History from UFES (Brazil), and I spent eight years running my own gardening business before moving into tech.
+                    I'm Wenner, a junior full stack developer based in the UK. I have a degree in History from UFES (Brazil), and I spent eight years running my own gardening business before moving into tech.
                     <br><br>
-                    Today I work as a freelance front-end developer and digital consultant: I've delivered a login system for a paying client and helped a local Portuguese café improve its SEO and online presence. I like building tools that solve real problems, like CoffeeFlow, the cash control app I made for our coffee farm.
+                    I started on the front end with HTML, CSS, JavaScript, TypeScript and React, and now I build back ends with Node.js and PostgreSQL. I like shipping complete work: automated tests, a GitHub Actions CI pipeline and continuous deployment to Netlify.
                     <br><br>
-                    Open to junior roles, freelance missions and collaborations across the galaxy!
+                    As a freelance developer and digital consultant, I've delivered a login system for a paying client and helped a local Portuguese café grow its revenue by 30% through better SEO and online presence. I also built CoffeeFlow for our own coffee business, which cut the time we spent tracking stock by hand by 70%.
+                    <br><br>
+                    Open to junior roles (on-site, hybrid or remote), freelance missions and collaborations across the galaxy!
                 </p>
 
-                <h3 class="skills-title">Skills</h3>
+                <h3 class="skills-title">Front-end</h3>
                 <div class="skills">
                     <span class="skill-tag">HTML5</span>
                     <span class="skill-tag">CSS3</span>
-                    <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">Git &amp; GitHub</span>
+                    <span class="skill-tag">JavaScript (ES6+)</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">React</span>
                     <span class="skill-tag">Responsive Design</span>
+                </div>
+
+                <h3 class="skills-title">Back-end</h3>
+                <div class="skills">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                </div>
+
+                <h3 class="skills-title">DevOps &amp; tools</h3>
+                <div class="skills">
+                    <span class="skill-tag">GitHub Actions CI</span>
+                    <span class="skill-tag">Automated Testing</span>
+                    <span class="skill-tag">Netlify CD</span>
+                    <span class="skill-tag">Git &amp; GitHub</span>
                 </div>
 
                 <h3 class="skills-title">Currently learning</h3>
                 <div class="skills">
-                    <span class="skill-tag learning">React</span>
-                    <span class="skill-tag learning">TypeScript</span>
-                    <span class="skill-tag learning">Node.js</span>
+                    <span class="skill-tag learning">Java</span>
+                    <span class="skill-tag learning">Python</span>
+                    <span class="skill-tag learning">Cyber Security (Level 2)</span>
                 </div>
             </div>
             <img src="Asset/Jedi_Wenner.jpg" alt="Illustration of Wenner as a Jedi holding a blue lightsaber">
@@ -79,15 +97,24 @@
             <p>Click a project to see the details, the code and the live demo.</p>
 
             <div class="project-list">
-                <div class="project-card" data-project="0" role="button" tabindex="0" aria-label="Open details about CoffeeFlow">
-                    <img src="Asset/coffeeflow.jpg" alt="CoffeeFlow cash control app on mobile">
+                <div class="project-card" data-project="0" role="button" tabindex="0" aria-label="Open details about Garden Advisor">
+                    <span class="client-badge">DevOps · CI/CD</span>
+                    <img src="Asset/garden-advisor.jpg" alt="Garden Advisor command-line tool: UK postcode to watering and frost advice">
                     <div class="project-overlay">
-                        <h3>CoffeeFlow</h3>
-                        <p>HTML, CSS, JavaScript, Chart.js</p>
+                        <h3>Garden Advisor</h3>
+                        <p>Node.js, REST APIs, GitHub Actions CI</p>
                     </div>
                 </div>
 
-                <div class="project-card" data-project="1" role="button" tabindex="0" aria-label="Open details about Household Budget Organizer">
+                <div class="project-card" data-project="1" role="button" tabindex="0" aria-label="Open details about CoffeeFlow">
+                    <img src="Asset/coffeeflow.jpg" alt="CoffeeFlow app for a coffee business, on mobile">
+                    <div class="project-overlay">
+                        <h3>CoffeeFlow</h3>
+                        <p>JavaScript, Chart.js · moving to Node.js + PostgreSQL</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="2" role="button" tabindex="0" aria-label="Open details about Household Budget Organizer">
                     <img src="Asset/household-budget.jpg" alt="Household Budget Organizer with budget chart and category cards">
                     <div class="project-overlay">
                         <h3>Household Budget Organizer</h3>
@@ -95,7 +122,7 @@
                     </div>
                 </div>
 
-                <div class="project-card" data-project="2" role="button" tabindex="0" aria-label="Open details about Space Login, a client project">
+                <div class="project-card" data-project="3" role="button" tabindex="0" aria-label="Open details about Space Login, a client project">
                     <span class="client-badge">Client project</span>
                     <img src="Asset/space-login.jpg" alt="Space Login page with glass effect over a nebula background">
                     <div class="project-overlay">
@@ -111,12 +138,12 @@
         <!-- Contact Section -->
         <section id="contact" class="contact">
             <h2>Get in Touch</h2>
-            <p>Looking for a front-end developer? Send a transmission to the Code Jedi Council.</p>
+            <p>Looking for a junior full stack developer? Send a transmission to the Code Jedi Council.</p>
             <div class="contact-links">
                 <a class="call-to-action" id="email-btn" href="mailto:wennerluiz6@gmail.com">Email me</a>
                 <a class="call-to-action outline" href="https://www.linkedin.com/in/wenner-luiz-santana-nunes-122712205" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a class="call-to-action outline" href="https://github.com/WennerNunes" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a class="call-to-action outline" href="Asset/Wenner-Nunes-CV.pdf" download>Download CV</a>
+                <a class="call-to-action outline" href="Asset/Wenner-Nunes-CV.pdf" download="Wenner_Nunes_Full_Stack_CV.pdf">Download CV</a>
             </div>
             <p class="contact-email">wennerluiz6@gmail.com</p>
             <p id="email-status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;"></p>
